@@ -1,0 +1,23 @@
+.admin-bg { background-color: #111111; color: #ffffff; min-height: 100vh; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+.admin-sidebar { background-color: #1a1a1a; border-right: 1px solid #333; width: 250px; display: flex; flex-direction: column; }
+.admin-nav-btn { background-color: transparent; color: #a1a1a1; border: none; padding: 12px 20px; text-align: left; transition: all 0.2s; border-radius: 8px; margin-bottom: 5px; font-size: 0.95rem; display: flex; align-items: center; gap: 10px; }
+.admin-nav-btn:hover { background-color: #2a2a2a; color: #fff; }
+.admin-nav-btn.active { background-color: var(--cor-primaria); color: #fff; font-weight: 500; }
+.admin-card { background-color: #1a1a1a; border: 1px solid #333; border-radius: 12px; padding: 20px; }
+.admin-card-title { color: #a1a1a1; font-size: 0.9rem; font-weight: 500; display: flex; align-items: center; gap: 10px; }
+.admin-card-value { color: #ffffff; font-size: 1.8rem; font-weight: bold; margin-top: 15px; }
+.admin-btn-primary { background-color: var(--cor-primaria); color: white; border: none; border-radius: 8px; padding: 10px 20px; font-weight: 500; transition: 0.2s; }
+.admin-btn-primary:hover { filter: brightness(1.1); }
+.admin-btn-outline { background-color: transparent; border: 1px solid #555; color: #fff; border-radius: 8px; padding: 10px 20px; transition: 0.2s; display: flex; align-items: center; gap: 8px; }
+.admin-btn-outline:hover { background-color: #333; }
+.admin-table { width: 100%; color: #fff; border-collapse: separate; border-spacing: 0; }
+.admin-table th { color: #a1a1a1; font-weight: 500; padding: 15px; border-bottom: 1px solid #333; font-size: 0.9rem; text-align: left; }
+.admin-table td { padding: 15px; border-bottom: 1px solid #222; vertical-align: middle; font-size: 0.95rem; }
+.admin-table-row-hover:hover { background-color: #222; transition: background-color 0.2s; }
+.admin-input { background-color: #000; border: 1px solid #333; color: #fff; border-radius: 8px; padding: 12px; width: 100%; transition: border 0.2s; }
+.admin-input:focus { border-color: var(--cor-primaria); outline: none; }
+.admin-retention-card { border: 1px solid rgba(220, 53, 69, 0.3); background-color: rgba(220, 53, 69, 0.05); }
+
+/* Switch Toggle styles specifically for dark mode */
+.form-check-input:checked { background-color: var(--cor-primaria); border-color: var(--cor-primaria); }
+.form-switch .form-check-input { width: 3em; height: 1.5em; cursor: pointer; }

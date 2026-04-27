@@ -1,0 +1,63 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A food or drink item in the menu",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "price": { "type": "number" },
+        "category": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "flavors": { "type": "array" },
+        "hasSugarOption": { "type": "boolean" },
+        "hasIceOption": { "type": "boolean" },
+        "isDivider": { "type": "boolean" },
+        "options": { "type": "array" },
+        "badge": { "type": "string" }
+      },
+      "required": ["name"]
+    },
+    "Setting": {
+      "title": "Setting",
+      "description": "Application settings (like banner)",
+      "type": "object",
+      "properties": {
+        "isActive": { "type": "boolean" },
+        "text": { "type": "string" }
+      },
+      "required": ["isActive", "text"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "User order from the menu",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "customerName": { "type": "string" },
+        "status": { "type": "string" },
+        "totalValue": { "type": "number" },
+        "items": { "type": "array" },
+        "obs": { "type": "string" },
+        "createdAt": { "type": "number" }
+      },
+      "required": ["customerName", "status", "totalValue", "items"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "List of products"
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/Setting" },
+      "description": "App settings like banners"
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders"
+    }
+  }
+}
